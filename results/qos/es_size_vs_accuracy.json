@@ -1,0 +1,865 @@
+{
+  "dataset": "EuroSAT-MS (Sentinel-2)",
+  "pairs": [
+    [
+      "AnnualCrop",
+      "Pasture"
+    ],
+    [
+      "AnnualCrop",
+      "PermanentCrop"
+    ],
+    [
+      "Pasture",
+      "HerbaceousVegetation"
+    ],
+    [
+      "River",
+      "SeaLake"
+    ],
+    [
+      "Highway",
+      "Residential"
+    ],
+    [
+      "Industrial",
+      "Residential"
+    ]
+  ],
+  "n_pairs": 6,
+  "raw_data_by_min_samples": {
+    "1": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "2": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "3": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "4": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "5": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "6": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "7": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "8": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "9": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "10": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "12": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "13": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "15": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "17": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "19": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "21": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "24": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "27": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "31": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "35": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "39": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "44": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "50": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "56": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "63": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "71": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "80": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "90": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "102": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "115": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "129": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "146": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "164": {
+      "streaming": {
+        "space": 49152.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "sparse": {
+        "space": 7744254.666666667,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7701388888888888,
+        "accuracy_sem": 0.051006617469894655
+      }
+    },
+    "185": {
+      "streaming": {
+        "space": 48705.0,
+        "accuracy_mean": 0.7680555555555556,
+        "accuracy_sem": 0.05235269850878999
+      },
+      "sparse": {
+        "space": 7726304.0,
+        "accuracy_mean": 0.7680555555555556,
+        "accuracy_sem": 0.05235269850878999
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7680555555555556,
+        "accuracy_sem": 0.05235269850878999
+      }
+    },
+    "208": {
+      "streaming": {
+        "space": 45348.0,
+        "accuracy_mean": 0.7736111111111111,
+        "accuracy_sem": 0.051122306543596494
+      },
+      "sparse": {
+        "space": 7581646.333333333,
+        "accuracy_mean": 0.7736111111111111,
+        "accuracy_sem": 0.051122306543596494
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7736111111111111,
+        "accuracy_sem": 0.051122306543596494
+      }
+    },
+    "235": {
+      "streaming": {
+        "space": 45056.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "sparse": {
+        "space": 7568268.666666667,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      }
+    },
+    "264": {
+      "streaming": {
+        "space": 45056.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "sparse": {
+        "space": 7568268.666666667,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      }
+    },
+    "298": {
+      "streaming": {
+        "space": 45056.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "sparse": {
+        "space": 7568268.666666667,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7819444444444444,
+        "accuracy_sem": 0.05018932776396967
+      }
+    },
+    "335": {
+      "streaming": {
+        "space": 44762.0,
+        "accuracy_mean": 0.7784722222222222,
+        "accuracy_sem": 0.05097824543078789
+      },
+      "sparse": {
+        "space": 7546398.0,
+        "accuracy_mean": 0.7784722222222222,
+        "accuracy_sem": 0.05097824543078789
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7784722222222222,
+        "accuracy_sem": 0.05097824543078789
+      }
+    },
+    "377": {
+      "streaming": {
+        "space": 40984.0,
+        "accuracy_mean": 0.7555555555555556,
+        "accuracy_sem": 0.05263748410125895
+      },
+      "sparse": {
+        "space": 7248073.166666667,
+        "accuracy_mean": 0.7555555555555556,
+        "accuracy_sem": 0.05263748410125895
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7555555555555556,
+        "accuracy_sem": 0.05263748410125895
+      }
+    },
+    "425": {
+      "streaming": {
+        "space": 38120.0,
+        "accuracy_mean": 0.7708333333333335,
+        "accuracy_sem": 0.05007710104811095
+      },
+      "sparse": {
+        "space": 6981810.833333333,
+        "accuracy_mean": 0.7708333333333335,
+        "accuracy_sem": 0.05007710104811095
+      },
+      "quantum": {
+        "space": 54.0,
+        "accuracy_mean": 0.7708333333333335,
+        "accuracy_sem": 0.05007710104811095
+      }
+    },
+    "479": {
+      "streaming": {
+        "space": 36864.0,
+        "accuracy_mean": 0.7465277777777777,
+        "accuracy_sem": 0.05472836142475563
+      },
+      "sparse": {
+        "space": 6859986.0,
+        "accuracy_mean": 0.7465277777777777,
+        "accuracy_sem": 0.05472836142475563
+      },
+      "quantum": {
+        "space": 53.833333333333336,
+        "accuracy_mean": 0.7465277777777777,
+        "accuracy_sem": 0.05472836142475563
+      }
+    },
+    "539": {
+      "streaming": {
+        "space": 32921.0,
+        "accuracy_mean": 0.7534722222222223,
+        "accuracy_sem": 0.04793595290881071
+      },
+      "sparse": {
+        "space": 6391677.5,
+        "accuracy_mean": 0.7534722222222223,
+        "accuracy_sem": 0.04793595290881071
+      },
+      "quantum": {
+        "space": 53.833333333333336,
+        "accuracy_mean": 0.7534722222222223,
+        "accuracy_sem": 0.04793595290881071
+      }
+    },
+    "607": {
+      "streaming": {
+        "space": 28672.0,
+        "accuracy_mean": 0.7138888888888889,
+        "accuracy_sem": 0.05601947504539952
+      },
+      "sparse": {
+        "space": 5857025.0,
+        "accuracy_mean": 0.7138888888888889,
+        "accuracy_sem": 0.05601947504539952
+      },
+      "quantum": {
+        "space": 51.0,
+        "accuracy_mean": 0.7138888888888889,
+        "accuracy_sem": 0.05601947504539952
+      }
+    },
+    "684": {
+      "streaming": {
+        "space": 24642.0,
+        "accuracy_mean": 0.7416666666666667,
+        "accuracy_sem": 0.04912427551063166
+      },
+      "sparse": {
+        "space": 5248702.333333333,
+        "accuracy_mean": 0.7416666666666667,
+        "accuracy_sem": 0.04912427551063166
+      },
+      "quantum": {
+        "space": 51.0,
+        "accuracy_mean": 0.7416666666666667,
+        "accuracy_sem": 0.04912427551063166
+      }
+    },
+    "770": {
+      "streaming": {
+        "space": 24576.0,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      },
+      "sparse": {
+        "space": 5238299.5,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      },
+      "quantum": {
+        "space": 51.0,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      }
+    },
+    "867": {
+      "streaming": {
+        "space": 24576.0,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      },
+      "sparse": {
+        "space": 5238299.5,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      },
+      "quantum": {
+        "space": 51.0,
+        "accuracy_mean": 0.7458333333333332,
+        "accuracy_sem": 0.047911634196278724
+      }
+    },
+    "976": {
+      "streaming": {
+        "space": 21826.0,
+        "accuracy_mean": 0.7493055555555556,
+        "accuracy_sem": 0.04587978145880623
+      },
+      "sparse": {
+        "space": 4677237.166666667,
+        "accuracy_mean": 0.7493055555555556,
+        "accuracy_sem": 0.04587978145880623
+      },
+      "quantum": {
+        "space": 51.0,
+        "accuracy_mean": 0.7493055555555556,
+        "accuracy_sem": 0.04587978145880623
+      }
+    },
+    "1099": {
+      "streaming": {
+        "space": 23.0,
+        "accuracy_mean": 0.5680555555555555,
+        "accuracy_sem": 0.03581161414707428
+      },
+      "sparse": {
+        "space": 5260.333333333333,
+        "accuracy_mean": 0.5680555555555555,
+        "accuracy_sem": 0.03581161414707428
+      },
+      "quantum": {
+        "space": 30.0,
+        "accuracy_mean": 0.5680555555555555,
+        "accuracy_sem": 0.03581161414707428
+      }
+    }
+  }
+}

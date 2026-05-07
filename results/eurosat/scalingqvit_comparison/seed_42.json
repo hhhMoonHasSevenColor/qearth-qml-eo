@@ -1,0 +1,58 @@
+{
+  "seed": 42,
+  "split": {
+    "n_train": 4000,
+    "n_val": 500,
+    "n_test": 500
+  },
+  "models": {
+    "qska_hybrid": {
+      "n_params": 8699,
+      "is_stub": false,
+      "test_acc": 0.8939999938011169,
+      "test_macro_f1": 0.8948351829328534,
+      "test_auc": 0.9895777777777777,
+      "best_epoch": 35,
+      "final_epoch": 40,
+      "converged": true,
+      "wall_clock_s": 1062.6313033103943,
+      "error": null
+    },
+    "scaling_qvit": {
+      "n_params": 8578,
+      "is_stub": false,
+      "test_acc": 0.8019999861717224,
+      "test_macro_f1": 0.8024394583109732,
+      "test_auc": 0.9745555555555555,
+      "best_epoch": 22,
+      "final_epoch": 27,
+      "converged": true,
+      "wall_clock_s": 1068.278908252716,
+      "error": null
+    },
+    "vit": {
+      "n_params": 6743,
+      "is_stub": false,
+      "test_acc": 0.906000018119812,
+      "test_macro_f1": 0.9059712735885899,
+      "test_auc": 0.9914177777777778,
+      "best_epoch": 44,
+      "final_epoch": 49,
+      "converged": true,
+      "wall_clock_s": 1343.277194738388,
+      "error": null
+    },
+    "cherrat_qvit": {
+      "n_params": 7095,
+      "is_stub": false,
+      "test_acc": 0.8460000157356262,
+      "test_macro_f1": 0.8433887782348947,
+      "test_auc": 0.9842044444444443,
+      "best_epoch": 37,
+      "final_epoch": 42,
+      "converged": true,
+      "wall_clock_s": 2075.5955154895782,
+      "error": null
+    }
+  }
+}

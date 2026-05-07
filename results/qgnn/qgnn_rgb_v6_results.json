@@ -1,0 +1,60 @@
+{
+  "eqgc": [
+    {
+      "seed": 0,
+      "n_params": 320,
+      "test_acc": 0.2608695652173913,
+      "best_val_acc": 0.30927835051546393,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    },
+    {
+      "seed": 1,
+      "n_params": 320,
+      "test_acc": 0.2670807453416149,
+      "best_val_acc": 0.31958762886597936,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    },
+    {
+      "seed": 2,
+      "n_params": 320,
+      "test_acc": 0.2795031055900621,
+      "best_val_acc": 0.28865979381443296,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    }
+  ],
+  "gin": [
+    {
+      "seed": 0,
+      "n_params": 346,
+      "test_acc": 0.33540372670807456,
+      "best_val_acc": 0.3711340206185567,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    },
+    {
+      "seed": 1,
+      "n_params": 346,
+      "test_acc": 0.37888198757763975,
+      "best_val_acc": 0.4020618556701031,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    },
+    {
+      "seed": 2,
+      "n_params": 346,
+      "test_acc": 0.40993788819875776,
+      "best_val_acc": 0.36082474226804123,
+      "n_train": 545,
+      "n_val": 97,
+      "n_test": 161
+    }
+  ]
+}

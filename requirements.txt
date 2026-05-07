@@ -1,0 +1,55 @@
+# =============================================================================
+# Submission Package Dependencies
+# =============================================================================
+# Tested against Python >= 3.10 on Windows 11 + Linux. The QSKA spectral
+# attention forward pass (specqvit/qska.py) is implemented as a pure PyTorch
+# matmul over the unary-basis butterfly orthogonal layer, so a CUDA-capable
+# GPU is recommended for QSKA training but not required.
+#
+# Optional sections (commented out below) are only needed for specific
+# experiments; see REPRODUCE.md for the per-experiment dependency matrix.
+# =============================================================================
+
+# --- Core scientific stack ---
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+
+# --- Classical baselines + tokenizers ---
+torch>=2.3
+torchvision>=0.18
+einops>=0.8
+
+# --- Quantum primitives (used by QFIM + sanity-check parity tests) ---
+pennylane>=0.36
+
+# --- Earth-observation data loading ---
+rasterio>=1.3            # multi-band geospatial readers
+tifffile>=2024.1         # EuroSAT-MS Sentinel-2 chip loader (qos/eurosat_utils.py)
+Pillow>=10.3
+scikit-learn>=1.5        # cross_val_score, RidgeClassifier, PCA
+
+# --- Statistics + experiment tooling ---
+statsmodels>=0.14
+tqdm>=4.66
+pyyaml>=6.0
+
+# --- Plotting (figure-generation scripts in figures/) ---
+matplotlib>=3.9
+seaborn>=0.13
+
+# --- Testing ---
+pytest>=8.2
+
+# --- Optional: Zhao 2026 QOS quickstart oracle (NOT required for the ---
+# --- machine-size scans this paper reports; only needed if a reviewer ---
+# --- wants to re-run the underlying JAX oracle simulation in       ---
+# --- external/quantum-oracle-sketching/notebooks/01_qos_quickstart.ipynb) ---
+# jax>=0.4.30
+# jaxlib>=0.4.30
+
+# --- Optional: hardware backends for IBM Quantum (not required for ---
+# --- this position paper; reserved for the companion methods paper) ---
+# qiskit>=1.2
+# qiskit-ibm-runtime>=0.25
+# qiskit-aer>=0.14

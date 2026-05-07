@@ -1,0 +1,14 @@
+{
+  "id": "anonymous/qska-hybrid-g-5-sen12-flood-pilot",
+  "title": "QSKA-Hybrid G=5 SEN12-FLOOD pilot",
+  "code_file": "kaggle_qska_sen12flood.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "accelerator": "nvidiaTeslaT4",
+  "dataset_sources": ["rhythmroy/sen12flood-flood-detection-dataset"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

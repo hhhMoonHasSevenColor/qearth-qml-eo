@@ -1,0 +1,58 @@
+{
+  "seed": 31415,
+  "split": {
+    "n_train": 400,
+    "n_val": 50,
+    "n_test": 50
+  },
+  "models": {
+    "qska_hybrid": {
+      "n_params": 7235,
+      "is_stub": false,
+      "test_acc": 0.8199999928474426,
+      "test_macro_f1": 0.823030303030303,
+      "test_auc": 0.9773333333333334,
+      "best_epoch": 36,
+      "final_epoch": 41,
+      "converged": true,
+      "wall_clock_s": 35.750075817108154,
+      "error": null
+    },
+    "qska_hybrid_no_spectral": {
+      "n_params": 7211,
+      "is_stub": false,
+      "test_acc": 0.7999999523162842,
+      "test_macro_f1": 0.7967210567210568,
+      "test_auc": 0.9560000000000001,
+      "best_epoch": 27,
+      "final_epoch": 32,
+      "converged": true,
+      "wall_clock_s": 20.271021366119385,
+      "error": null
+    },
+    "qska_hybrid_linear": {
+      "n_params": 7307,
+      "is_stub": false,
+      "test_acc": 0.8399999737739563,
+      "test_macro_f1": 0.8425685425685426,
+      "test_auc": 0.9844444444444445,
+      "best_epoch": 38,
+      "final_epoch": 43,
+      "converged": true,
+      "wall_clock_s": 29.577171325683594,
+      "error": null
+    },
+    "vit_l4_h2": {
+      "n_params": 11191,
+      "is_stub": false,
+      "test_acc": 0.8399999737739563,
+      "test_macro_f1": 0.8375757575757575,
+      "test_auc": 0.9933333333333334,
+      "best_epoch": 28,
+      "final_epoch": 33,
+      "converged": true,
+      "wall_clock_s": 18.69922423362732,
+      "error": null
+    }
+  }
+}
